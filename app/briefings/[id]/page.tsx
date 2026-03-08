@@ -4,6 +4,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { ensureSeedData } from "@/lib/seed";
 import { getBriefingById, getUserProfile } from "@/lib/store";
 
+export const dynamic = "force-dynamic";
+
 export default async function BriefingDetailPage({ params }: { params: Promise<{ id: string }> }) {
   await ensureSeedData();
   const { id } = await params;
@@ -51,7 +53,7 @@ export default async function BriefingDetailPage({ params }: { params: Promise<{
         </CardHeader>
         <CardContent className="space-y-2 text-sm">
           {briefing.whyItMatters.map((line) => (
-            <p key={line}>{line}</p>
+            <p key={line}>- {line}</p>
           ))}
         </CardContent>
       </Card>
@@ -59,7 +61,9 @@ export default async function BriefingDetailPage({ params }: { params: Promise<{
       <Card>
         <CardHeader>
           <CardTitle>Am I Affected?</CardTitle>
-          <CardDescription>Using your current profile ({profile.city}, {profile.leaseType})</CardDescription>
+          <CardDescription>
+            Using your current profile ({profile.city}, {profile.leaseType})
+          </CardDescription>
         </CardHeader>
         <CardContent className="space-y-2 text-sm">
           <p>

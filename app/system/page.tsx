@@ -3,6 +3,8 @@ import { ensureSeedData } from "@/lib/seed";
 import { runEvaluations, getOrRunEvalResults } from "@/lib/evals/run";
 import { getRecentTraces, listBriefings, listSnapshots } from "@/lib/store";
 
+export const dynamic = "force-dynamic";
+
 export default async function SystemPage() {
   await ensureSeedData();
 
@@ -32,7 +34,7 @@ export default async function SystemPage() {
           </div>
           <div className="rounded-md border p-3">
             <p className="font-semibold">ADK Workflow</p>
-            <p>Drift Core: ingest → normalize → diff → classify → summarize → impact</p>
+            <p>{"Drift Core: ingest -> normalize -> diff -> classify -> summarize -> impact"}</p>
           </div>
           <div className="rounded-md border p-3">
             <p className="font-semibold">Knowledge Base</p>
@@ -48,7 +50,9 @@ export default async function SystemPage() {
           </div>
           <div className="rounded-md border p-3">
             <p className="font-semibold">Stored Assets</p>
-            <p>{listSnapshots().length} snapshots | {listBriefings().length} briefings</p>
+            <p>
+              {listSnapshots().length} snapshots | {listBriefings().length} briefings
+            </p>
           </div>
         </CardContent>
       </Card>

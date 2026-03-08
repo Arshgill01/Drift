@@ -4,6 +4,8 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { ensureSeedData } from "@/lib/seed";
 import { getUserProfile, listBriefings } from "@/lib/store";
 
+export const dynamic = "force-dynamic";
+
 export default async function HomePage() {
   await ensureSeedData();
   const feed = listBriefings();
