@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 36 33% 97%;
+  --foreground: 210 15% 10%;
+  --card: 0 0% 100%;
+  --card-foreground: 210 15% 10%;
+  --primary: 188 75% 30%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 30 55% 91%;
+  --secondary-foreground: 210 16% 12%;
+  --muted: 45 32% 93%;
+  --muted-foreground: 210 8% 35%;
+  --accent: 19 82% 54%;
+  --accent-foreground: 0 0% 100%;
+  --border: 210 15% 85%;
+  --input: 210 15% 85%;
+  --ring: 188 75% 30%;
+  --radius: 0.75rem;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  background-image:
+    radial-gradient(circle at 0% 0%, rgba(31, 155, 171, 0.08), transparent 32%),
+    radial-gradient(circle at 100% 20%, rgba(233, 108, 52, 0.1), transparent 34%);
+  min-height: 100vh;
+}
+
+[data-urgency="high"] {
+  @apply border-red-300 bg-red-50;
+}
+
+[data-urgency="medium"] {
+  @apply border-amber-300 bg-amber-50;
+}
+
+[data-urgency="low"] {
+  @apply border-emerald-300 bg-emerald-50;
+}
