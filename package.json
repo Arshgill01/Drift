@@ -8,7 +8,7 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "evals": "node scripts/run-evals.mjs"
+    "evals": "node scripts/run-evals.js"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",
