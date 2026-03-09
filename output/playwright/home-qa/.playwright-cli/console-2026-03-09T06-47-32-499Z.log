@@ -1,0 +1,63 @@
+[    1316ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/css/app/layout.css?v=1773038853535:0
+[    1352ms] Event
+[    1372ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[    1560ms] Error: Cannot find module './638.js'
+Require stack:
+- /Users/arshdeepsingh/Developer/drift-ui/.next/server/webpack-runtime.js
+- /Users/arshdeepsingh/Developer/drift-ui/.next/server/app/chat/page.js
+- /Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/require.js
+- /Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/load-components.js
+- /Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/build/utils.js
+- /Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/build/swc/options.js
+- /Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/build/swc/index.js
+- /Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/build/next-config-ts/transpile-config.js
+- /Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/config.js
+- /Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/next.js
+- /Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/lib/start-server.js
+    at Function.<anonymous> (node:internal/modules/cjs/loader:1383:15)
+    at <unknown> (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/require-hook.js:55:36)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+    at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+    at Function._load (node:internal/modules/cjs/loader:1192:37)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at mod.require (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:147:16)
+    at __webpack_require__.f.require (file:///Users/arshdeepsingh/Developer/drift-ui/.next/server/webpack-runtime.js:198:28)
+    at <unknown> (file:///Users/arshdeepsingh/Developer/drift-ui/.next/server/webpack-runtime.js:111:40)
+    at Array.reduce (<anonymous>)
+    at __webpack_require__.e (file:///Users/arshdeepsingh/Developer/drift-ui/.next/server/webpack-runtime.js:110:67)
+    at Array.map (<anonymous>)
+    at __webpack_require__.X (file:///Users/arshdeepsingh/Developer/drift-ui/.next/server/webpack-runtime.js:162:22)
+    at <unknown> (file:///Users/arshdeepsingh/Developer/drift-ui/.next/server/app/page.js:1:16097)
+    at Object.<anonymous> (file:///Users/arshdeepsingh/Developer/drift-ui/.next/server/app/page.js:1:16149)
+    at Module._compile (node:internal/modules/cjs/loader:1706:14)
+    at Object..js (node:internal/modules/cjs/loader:1839:10)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.<anonymous> (node:internal/modules/cjs/loader:1463:12)
+    at mod.require (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:147:16)
+    at requirePage (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/require.js:103:84)
+    at loadComponentsImpl (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/load-components.js:107:57)
+    at async DevServer.findPageComponentsImpl (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/next-server.js:745:36)
+    at async DevServer.findPageComponents (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/dev/next-dev-server.js:610:20)
+    at async DevServer.renderPageComponent (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/base-server.js:2246:24)
+    at async DevServer.renderToResponseImpl (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/base-server.js:2297:32)
+    at async DevServer.pipeImpl (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/base-server.js:959:25)
+    at async NextNodeServer.handleCatchallRenderRequest (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/next-server.js:281:17)
+    at async DevServer.handleRequestImpl (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/base-server.js:853:17)
+    at async (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/dev/next-dev-server.js:371:20)
+    at async Span.traceAsyncFn (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/trace/trace.js:153:20)
+    at async DevServer.handleRequest (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/dev/next-dev-server.js:368:24)
+    at async invokeRender (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/lib/router-server.js:230:21)
+    at async handleRequest (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/lib/router-server.js:408:24)
+    at async requestHandlerImpl (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/lib/router-server.js:432:13)
+    at async Server.requestListener (file:///Users/arshdeepsingh/Developer/drift-ui/node_modules/next/dist/server/lib/start-server.js:146:13)
+[   19600ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/css/app/layout.css?v=1773038872006:0
+[   19612ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/chunks/app-pages-internals.js:0
+[   19613ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/chunks/main-app.js?v=1773038872006:0
+[   19614ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/chunks/app/page.js:0

@@ -1,0 +1,114 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]:
+        - heading "Drift" [level=1] [ref=e6]
+        - paragraph [ref=e7]: Watch policy updates, detect meaningful changes, personalize impact.
+      - navigation [ref=e8]:
+        - link "Change Feed" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - link "Profile" [ref=e10] [cursor=pointer]:
+          - /url: /profile
+        - link "Chat" [ref=e11] [cursor=pointer]:
+          - /url: /chat
+        - link "System View" [ref=e12] [cursor=pointer]:
+          - /url: /system
+  - main [ref=e13]:
+    - generic [ref=e14]:
+      - generic [ref=e16]:
+        - generic [ref=e17]:
+          - generic [ref=e18]: California baseline + San Francisco pilot
+          - heading "When renter rules shift, Drift flags what changed, who it affects, and what to do next." [level=2] [ref=e19]
+          - paragraph [ref=e20]: Feed-first policy change monitoring grounded in controlled snapshots, with personalized impact tied to your renter profile.
+          - generic [ref=e21]:
+            - generic [ref=e22]: Latest meaningful update
+            - paragraph [ref=e23]: San Francisco Rent Ordinance Relocation Timing
+            - link "Review change" [ref=e24] [cursor=pointer]:
+              - /url: /briefings/b334567a-1961-4b8a-a8f5-405b1912beaa
+        - generic [ref=e25]:
+          - generic [ref=e26]:
+            - paragraph [ref=e27]: Changes tracked
+            - paragraph [ref=e28]: "3"
+          - generic [ref=e29]:
+            - paragraph [ref=e30]: Meaningful
+            - paragraph [ref=e31]: "2"
+          - generic [ref=e32]:
+            - paragraph [ref=e33]: SF updates
+            - paragraph [ref=e34]: "2"
+          - generic [ref=e35]:
+            - paragraph [ref=e36]: Profile city
+            - paragraph [ref=e37]: San Francisco
+      - generic [ref=e38]:
+        - generic [ref=e39]:
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - generic [ref=e42]: Featured meaningful change
+              - generic [ref=e43]: SF
+              - generic [ref=e44]: HIGH
+              - generic [ref=e45]: San Francisco tenants facing no-fault eviction notices
+            - heading "San Francisco Rent Ordinance Relocation Timing" [level=3] [ref=e46]
+            - paragraph [ref=e47]: "MEANINGFUL change detected: Added: For no-fault evictions, landlords must provide a relocation payment within 10 days after serving notice."
+            - paragraph [ref=e48]: Detected 3/9/2026
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - generic [ref=e51]:
+                - paragraph [ref=e52]: What changed
+                - list [ref=e53]:
+                  - listitem [ref=e54]: "- Added: For no-fault evictions, landlords must provide a relocation payment within 10 days after serving notice."
+                  - listitem [ref=e55]: "- Removed: For no-fault evictions, landlords must provide a relocation payment within 15 days after serving notice."
+              - generic [ref=e56]:
+                - paragraph [ref=e57]: Who is most affected
+                - list [ref=e58]:
+                  - listitem [ref=e59]: "- Users with matching profile signals"
+                  - listitem [ref=e60]: "- Lease type: month-to-month"
+            - link "Open full briefing" [ref=e61] [cursor=pointer]:
+              - /url: /briefings/b334567a-1961-4b8a-a8f5-405b1912beaa
+        - generic [ref=e62]:
+          - generic [ref=e63]:
+            - heading "Why this affects you" [level=3] [ref=e64]
+            - paragraph [ref=e65]: "Based on your profile in San Francisco: month-to-month, pre-1979 building, 16+ units."
+          - generic [ref=e66]:
+            - generic [ref=e67]:
+              - generic [ref=e68]: Likely affected
+              - generic [ref=e69]: "Confidence: medium"
+            - paragraph [ref=e71]: Relocation or notice timing language changed.
+            - generic [ref=e72]:
+              - paragraph [ref=e73]: Suggested next step
+              - paragraph [ref=e74]: If you receive a no-fault notice, confirm payment deadline with SF Rent Board.
+            - link "Update renter profile" [ref=e75] [cursor=pointer]:
+              - /url: /profile
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - heading "Recent change feed" [level=3] [ref=e78]
+          - paragraph [ref=e79]: Compact view of policy updates across California baseline rules and the SF pilot.
+        - generic [ref=e80]:
+          - generic [ref=e81]:
+            - generic [ref=e82]:
+              - paragraph [ref=e83]: San Francisco Rent Ordinance Relocation Timing
+              - paragraph [ref=e84]: "MEANINGFUL change detected: Added: For no-fault evictions, landlords must provide a relocation payment within 10 days after serving notice."
+            - generic [ref=e85]:
+              - generic [ref=e86]: meaningful
+              - generic [ref=e87]: SF
+              - generic [ref=e88]: high
+              - link "Open" [ref=e89] [cursor=pointer]:
+                - /url: /briefings/b334567a-1961-4b8a-a8f5-405b1912beaa
+          - generic [ref=e90]:
+            - generic [ref=e91]:
+              - paragraph [ref=e92]: San Francisco Rent Board FAQ Update
+              - paragraph [ref=e93]: Cosmetic update detected. No material renter-rights shift found.
+            - generic [ref=e94]:
+              - generic [ref=e95]: cosmetic
+              - generic [ref=e96]: SF
+              - generic [ref=e97]: low
+              - link "Open" [ref=e98] [cursor=pointer]:
+                - /url: /briefings/d662e848-0ec7-459b-b00b-8a4736989c4c
+          - generic [ref=e99]:
+            - generic [ref=e100]:
+              - paragraph [ref=e101]: AB 1482 Rent Cap and Just-Cause
+              - paragraph [ref=e102]: "MEANINGFUL change detected: Added: Annual rent increases are capped at 5% plus regional CPI, not to exceed 8% total in a 12-month period."
+            - generic [ref=e103]:
+              - generic [ref=e104]: meaningful
+              - generic [ref=e105]: CA
+              - generic [ref=e106]: high
+              - link "Open" [ref=e107] [cursor=pointer]:
+                - /url: /briefings/b1c3c040-acbd-4834-83c2-2285f5d8dd52
