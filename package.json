@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit",
-    "evals": "node scripts/run-evals.js"
+    "evals": "node scripts/run-evals.js",
+    "review:judge": "playwright test --config=tests/e2e/playwright.config.ts"
   },
   "dependencies": {
     "class-variance-authority": "^0.7.1",
@@ -20,6 +21,7 @@
     "tailwind-merge": "^2.5.5"
   },
   "devDependencies": {
+    "@playwright/test": "^1.58.2",
     "@types/node": "^22.10.2",
     "@types/react": "^19.0.2",
     "@types/react-dom": "^19.0.2",
