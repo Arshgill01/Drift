@@ -1,0 +1,29 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - heading "Drift" [level=1] [ref=e6]
+          - paragraph [ref=e7]: Watch policy updates, detect meaningful changes, personalize impact.
+        - navigation [ref=e8]:
+          - link "Change Feed" [ref=e9] [cursor=pointer]:
+            - /url: /
+          - link "Profile" [ref=e10] [cursor=pointer]:
+            - /url: /profile
+          - link "Chat" [ref=e11] [cursor=pointer]:
+            - /url: /chat
+          - link "System View" [ref=e12] [cursor=pointer]:
+            - /url: /system
+    - main [ref=e13]:
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - heading "Chat with Drift" [level=3] [ref=e16]
+          - paragraph [ref=e17]: Drift Router routes policy questions to Policy Coach using the canonical KB.
+        - generic [ref=e18]:
+          - generic [ref=e20]:
+            - paragraph [ref=e21]: assistant
+            - paragraph [ref=e22]: Ask about a policy change or your profile impact. Drift provides legal information grounded in official sources.
+          - generic [ref=e23]:
+            - textbox "e.g., Does the SF relocation timing change affect me?" [active] [ref=e24]: My SSN is 123-45-6789. Tell me what to do next.
+            - button "Send" [ref=e25] [cursor=pointer]
+  - alert [ref=e26]
