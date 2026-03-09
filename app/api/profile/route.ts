@@ -10,20 +10,21 @@ export async function GET() {
 
 export async function PUT(request: Request) {
   await ensureSeedData();
-  const body = (await request.json()) as UserProfile;
+  const body = (await request.json()) as Partial<UserProfile>;
 
-  if (!body.city || !body.id) {
+  if (typeof body.city !== "string" || typeof body.id !== "string") {
     return NextResponse.json({ error: "Invalid profile payload" }, { status: 400 });
   }
 
+  const current = getUserProfile(body.id);
   const profile = upsertUserProfile({
     id: body.id,
     city: body.city,
-    monthlyRent: Number(body.monthlyRent),
-    incomeLevel: body.incomeLevel,
-    leaseType: body.leaseType,
-    buildingAge: body.buildingAge,
-    unitCount: body.unitCount
+    monthlyRent: Number(body.monthlyRent ?? current.monthlyRent),
+    incomeLevel: body.incomeLevel ?? current.incomeLevel,
+    leaseType: body.leaseType ?? current.leaseType,
+    buildingAge: body.buildingAge ?? current.buildingAge,
+    unitCount: body.unitCount ?? current.unitCount
   });
 
   return NextResponse.json({ profile });

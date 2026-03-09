@@ -1,13 +1,11 @@
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ensureSeedData } from "@/lib/seed";
 import { getUserProfile, listBriefings } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
-  await ensureSeedData();
   const feed = listBriefings();
   const profile = getUserProfile();
   const meaningfulCount = feed.filter((briefing) => briefing.significance === "meaningful").length;
