@@ -1,13 +1,11 @@
 import { notFound } from "next/navigation";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ensureSeedData } from "@/lib/seed";
 import { getBriefingById, getUserProfile } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
 export default async function BriefingDetailPage({ params }: { params: Promise<{ id: string }> }) {
-  await ensureSeedData();
   const { id } = await params;
   const briefing = getBriefingById(id);
 

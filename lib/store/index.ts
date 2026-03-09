@@ -11,18 +11,32 @@ import {
   saveSnapshots,
   writeEvalResults
 } from "@/lib/store/files";
+import { createDefaultProfile, DEFAULT_PROFILE_ID, normalizeProfileDraft } from "@/lib/profile-normalization";
 import type { ChangeBriefing, PolicySnapshot, TraceEvent, UserProfile } from "@/lib/types";
 
-const defaultProfile: UserProfile = {
-  id: "default-profile",
-  city: "San Francisco",
-  monthlyRent: 2800,
-  incomeLevel: "moderate",
-  leaseType: "month-to-month",
-  buildingAge: "pre-1979",
-  unitCount: "16+",
-  updatedAt: new Date().toISOString()
-};
+function asStoredProfile(profile: Omit<UserProfile, "updatedAt">): UserProfile {
+  return {
+    ...profile,
+    updatedAt: new Date().toISOString()
+  };
+}
+
+function normalizeStoredProfile(profile: UserProfile): UserProfile {
+  const normalized = normalizeProfileDraft({
+    id: profile.id,
+    city: profile.city,
+    monthlyRent: profile.monthlyRent,
+    incomeLevel: profile.incomeLevel,
+    leaseType: profile.leaseType,
+    buildingAge: profile.buildingAge,
+    unitCount: profile.unitCount
+  });
+
+  return {
+    ...normalized,
+    updatedAt: profile.updatedAt
+  };
+}
 
 export function createSnapshot(input: Omit<PolicySnapshot, "id" | "createdAt" | "contentHash">): PolicySnapshot {
   return {
@@ -65,22 +79,19 @@ export function getBriefingById(id: string) {
   return getBriefings().find((item) => item.id === id) ?? null;
 }
 
-export function getUserProfile(profileId = defaultProfile.id) {
+export function getUserProfile(profileId = DEFAULT_PROFILE_ID) {
   const profiles = getProfiles();
   if (profiles.length === 0) {
-    saveProfiles([defaultProfile]);
-    return defaultProfile;
+    return asStoredProfile(createDefaultProfile(DEFAULT_PROFILE_ID));
   }
-  return profiles.find((profile) => profile.id === profileId) ?? profiles[0];
+  const selected = profiles.find((profile) => profile.id === profileId) ?? profiles[0];
+  return normalizeStoredProfile(selected);
 }
 
 export function upsertUserProfile(profile: Omit<UserProfile, "updatedAt">) {
   const profiles = getProfiles();
-  const next: UserProfile = {
-    ...profile,
-    updatedAt: new Date().toISOString()
-  };
-  const idx = profiles.findIndex((item) => item.id === profile.id);
+  const next = asStoredProfile(normalizeProfileDraft(profile));
+  const idx = profiles.findIndex((item) => item.id === next.id);
   if (idx === -1) {
     profiles.push(next);
   } else {

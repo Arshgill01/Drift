@@ -1,13 +1,10 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ensureSeedData } from "@/lib/seed";
 import { runEvaluations, getOrRunEvalResults } from "@/lib/evals/run";
 import { getRecentTraces, listBriefings, listSnapshots } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
 export default async function SystemPage() {
-  await ensureSeedData();
-
   let evalResults = getOrRunEvalResults();
   if (!evalResults) {
     const summaries = await runEvaluations();

@@ -88,6 +88,10 @@ export async function runDriftCoreIngest(input: IngestInput): Promise<{
     }
 
     const diff = computeStructuredDiff(previous.content, normalizedText);
+    if (diff.added.length === 0 && diff.removed.length === 0) {
+      return { snapshot, briefing: null };
+    }
+
     const classification = classifyChange(diff);
 
     const localSummary = summarizeChangedLines(diff.added, diff.removed);

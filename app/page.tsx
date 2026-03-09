@@ -1,13 +1,11 @@
 import { FeedCard } from "@/components/feed-card";
 import { IngestPanel } from "@/components/ingest-panel";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { ensureSeedData } from "@/lib/seed";
 import { getUserProfile, listBriefings } from "@/lib/store";
 
 export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
-  await ensureSeedData();
   const feed = listBriefings();
   const profile = getUserProfile();
 

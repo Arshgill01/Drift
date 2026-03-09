@@ -1,4 +1,5 @@
 import type { ImpactAssessment, UserProfile, Urgency } from "@/lib/types";
+import { isSanFranciscoCity } from "@/lib/profile-normalization";
 
 function urgencyFromSignals(signals: string[], defaultUrgency: Urgency): Urgency {
   if (signals.some((item) => item.includes("deadline") || item.includes("eviction"))) {
@@ -23,7 +24,7 @@ export function assessProfileImpact(params: {
   const profileSignals: string[] = [];
   let affected = false;
 
-  if (jurisdiction === "SF" && profile.city !== "San Francisco") {
+  if (jurisdiction === "SF" && !isSanFranciscoCity(profile.city)) {
     return {
       affected: false,
       urgency: "low",
